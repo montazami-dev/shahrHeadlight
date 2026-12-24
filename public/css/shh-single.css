@@ -1,0 +1,122 @@
+/* شهر هدلایت — ظاهر جدید سینگل محصول و پک (محدود به .shh-single) */
+.shh-single { --brand:#ff8205; --amber:#fbbf24; --ink:#0a1220; --night:#030f1c; --cream:#fcf4ee; --sand:#f4e5da; --line:#ecd6c5;
+  background:var(--cream); color:var(--ink); font-family:Vazirmatn,Tahoma,sans-serif; overflow-x:clip; padding-bottom:1rem; }
+.shh-single button, .shh-single input, .shh-single select { font-family:inherit; }
+.shh-single :focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
+
+/* رنگ‌بندی کلاس‌های موجود (Blade و خروجی JavaScript) */
+.shh-single [class~="bg-[#16306c]"] { background-color: var(--night); }
+.shh-single [class~="bg-[#eae6f4]"] { background-color: var(--sand); }
+.shh-single [class~="bg-[#ec4899]"] { background-color: var(--brand); }
+.shh-single [class~="bg-[#f8f3fa]"] { background-color: var(--cream); }
+.shh-single [class~="bg-[#fdb4d0]"] { background-color: var(--brand); }
+.shh-single [class~="bg-[#fde6f1]"] { background-color: var(--sand); }
+.shh-single [class~="border-[#bdd1f3]"] { border-color: var(--line); }
+.shh-single [class~="border-[#ec4899]"] { border-color: var(--brand); }
+.shh-single [class~="border-[#fdb4d0]"] { border-color: var(--line); }
+.shh-single [class~="border-[#fdb4d0]/60"] { border-color: color-mix(in srgb, var(--line) 60%, transparent); }
+.shh-single [class~="border-[#fde6f1]"] { border-color: var(--sand); }
+.shh-single [class~="border-t-[#16306c]"] { border-top-color: var(--ink); }
+.shh-single [class~="fill-[#16306c]"] { fill: var(--ink); }
+.shh-single [class~="ring-[#ec4899]"] { --tw-ring-color: var(--brand); }
+.shh-single [class~="ring-[#fdb4d0]"] { --tw-ring-color: var(--brand); }
+.shh-single [class~="ring-[#fde6f1]"] { --tw-ring-color: var(--sand); }
+.shh-single [class~="text-[#16306c]"] { color: var(--ink); }
+.shh-single [class~="text-[#16306c]/40"] { color: color-mix(in srgb, var(--ink) 40%, transparent); }
+.shh-single [class~="text-[#16306c]/50"] { color: color-mix(in srgb, var(--ink) 50%, transparent); }
+.shh-single [class~="text-[#16306c]/60"] { color: color-mix(in srgb, var(--ink) 60%, transparent); }
+.shh-single [class~="text-[#16306c]/70"] { color: color-mix(in srgb, var(--ink) 70%, transparent); }
+.shh-single [class~="text-[#16306c]/80"] { color: color-mix(in srgb, var(--ink) 80%, transparent); }
+.shh-single [class~="text-[#ec4899]"] { color: var(--brand); }
+.shh-single [class~="focus-visible:ring-[#fdb4d0]"]:focus-visible { --tw-ring-color: var(--brand); }
+.shh-single [class~="focus:border-[#ec4899]"]:focus { border-color: var(--brand); }
+.shh-single [class~="hover:bg-[#ec4899]"]:hover { background-color: var(--brand); }
+.shh-single [class~="hover:bg-[#f8f3fa]"]:hover { background-color: var(--cream); }
+.shh-single [class~="hover:bg-[#fde6f1]"]:hover { background-color: var(--sand); }
+.shh-single [class~="hover:text-[#16306c]"]:hover { color: var(--ink); }
+.shh-single [class~="disabled:hover:bg-[#fdb4d0]"]:disabled:hover { background-color: var(--brand); }
+.shh-single [class~="disabled:hover:text-[#16306c]"]:disabled:hover { color: var(--ink); }
+
+/* نوار پیشرفت اسکرول */
+.shh-single .shh-progress { position:fixed; inset:0 0 auto 0; height:3px; z-index:70; background:linear-gradient(to left,var(--brand),var(--amber)); transform-origin:right; transform:scaleX(0); pointer-events:none; }
+
+/* چیدمان و کارت‌ها */
+.shh-single .shh-crumb { padding-block:.5rem; margin-block:.75rem; }
+.shh-single .shh-crumb button:hover, .shh-single .shh-crumb a:hover span { color:var(--brand); }
+.shh-single .shh-product > div { gap:1rem; }
+.shh-single .shh-gallery > div:first-child { gap:.5rem; }
+.shh-single .shh-product .shh-gallery, .shh-single .shh-info, .shh-single .shh-buybox { border:1px solid var(--sand); border-radius:1rem; background:var(--cream); box-shadow:0 1px 3px rgb(10 18 32 / .07); }
+.shh-single .shh-product .shh-gallery, .shh-single .shh-product .shh-info { padding:.75rem; }
+.shh-single .shh-buybox { box-shadow:0 14px 34px rgb(10 18 32 / .10); transition:box-shadow .3s,border-color .3s; }
+.shh-single .shh-buybox:hover { border-color:color-mix(in srgb,var(--brand) 50%,transparent); }
+.shh-single .shh-pack { background:var(--cream); border:1px solid var(--sand); border-radius:1.25rem; margin-top:1rem; box-shadow:0 14px 34px rgb(10 18 32 / .08); }
+
+/* عنوان‌ها با خط نارنجی */
+.shh-single h1, .shh-single .shh-title, .shh-single h6, .shh-single .shh-info h3 { position:relative; padding-bottom:.375rem; font-weight:800; }
+.shh-single h1::after, .shh-single .shh-title::after, .shh-single h6::after, .shh-single .shh-info h3::after { content:""; position:absolute; bottom:0; right:0; width:2.5rem; height:2px; border-radius:99px; background:var(--brand); transition:width .5s; }
+.shh-single h1:hover::after, .shh-single .shh-title:hover::after, .shh-single h6:hover::after { width:100%; }
+.shh-single .shh-info h3.lg\:hidden::after { display:none; }
+
+/* ویژگی‌ها، آمار پک و اقلام */
+.shh-single .shh-info li, .shh-single .shh-stat, .shh-single .shh-item { border:1px solid var(--sand); box-shadow:0 1px 3px rgb(10 18 32 / .06); transition:transform .3s,box-shadow .3s,border-color .3s; }
+.shh-single .shh-info li:hover, .shh-single .shh-stat:hover, .shh-single .shh-item:hover { transform:translateY(-4px); border-color:color-mix(in srgb,var(--brand) 50%,transparent); box-shadow:0 14px 28px rgb(10 18 32 / .10); }
+.shh-single .shh-item img { mix-blend-mode:multiply; transition:transform .5s; }
+.shh-single .shh-item:hover img { transform:scale(1.1); }
+
+/* گالری */
+.shh-single #mainImage, .shh-single #gallery_pack_single_primary_img img { transition:opacity .3s,transform .7s; }
+.shh-single #mainImage:hover, .shh-single #gallery_pack_single_primary_img:hover img { transform:scale(1.04); }
+.shh-single #gallery_pack_single_primary_img, .shh-single .shh-product .shh-gallery > div > div:first-child { overflow:hidden; border-radius:.875rem; }
+.shh-single .shh-swap { opacity:.15; }
+.shh-single .gallery, .shh-single .shh-pack .gallery_pack_single { cursor:pointer; border:2px solid var(--sand); border-radius:.75rem; transition:border-color .3s,transform .3s; }
+.shh-single .gallery:hover, .shh-single .shh-pack .gallery_pack_single:hover { transform:translateY(-3px); }
+.shh-single .shh-thumb-active, .shh-single .shh-thumb-active.gallery_pack_single { border-color:var(--brand); }
+.shh-single .gallery img { border-radius:.5rem; }
+
+/* تب‌ها */
+.shh-single [data-shh-tabs] > .sticky { background:var(--cream); z-index:20; padding-block:.5rem; }
+.shh-single .product-tab-btn { border:0; border-radius:99px; margin-bottom:.5rem; transition:background-color .3s,color .3s,transform .2s; }
+.shh-single .product-tab-btn:active { transform:scale(.95); }
+.shh-single .product-tab-btn[class~="border-[#ec4899]"] { background:var(--night); color:#fff; }
+.shh-single .product-tab-content:not(.hidden) { animation:shh-rise .5s cubic-bezier(.2,.8,.2,1) both; }
+
+/* انتخاب ویژگی‌ها */
+.shh-single #productFeatureLevels > * { animation:shh-rise .5s cubic-bezier(.2,.8,.2,1) both; }
+.shh-single #productFeatureLevels button { transition:transform .2s,box-shadow .2s,background-color .2s,border-color .2s; }
+.shh-single #productFeatureLevels button:hover:not(:disabled) { transform:translateY(-2px); box-shadow:0 8px 18px rgb(255 130 5 / .25); }
+.shh-single #productFeatureLevels button:active { transform:scale(.95); }
+
+/* دکمه افزودن به سبد خرید */
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > :is(button,a) { position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; gap:.5rem; width:100%; height:100%; min-height:2.75rem; border:0; border-radius:99px; background:linear-gradient(to left,var(--brand),var(--amber)); color:var(--ink); font-weight:800; box-shadow:0 6px 16px rgb(255 130 5 / .3); transition:transform .3s,box-shadow .3s; }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > :is(button,a) span { color:var(--ink); }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > :is(button,a) svg { fill:var(--ink); }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > :is(button,a):not(:disabled)::after { content:""; position:absolute; inset-block:0; left:-40%; width:30%; transform:skewX(-20deg); background:linear-gradient(90deg,transparent,rgb(255 255 255 / .7),transparent); transition:left .6s; }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > :is(button,a):not(:disabled):hover { transform:translateY(-2px); box-shadow:0 12px 24px rgb(255 130 5 / .45); }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > :is(button,a):not(:disabled):hover::after { left:120%; }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > :is(button,a):not(:disabled):active { transform:scale(.95); }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > button:disabled { background:var(--sand); box-shadow:none; cursor:not-allowed; }
+
+/* کنترل تعداد (خروجی cart.js / singlePack.js) */
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > div:not(.animate-spin) { background:var(--night); color:#fff; border-radius:99px; min-height:2.75rem; box-shadow:0 10px 22px rgb(3 15 28 / .3); animation:shh-open .45s cubic-bezier(.3,1.4,.5,1) both; }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > div input { color:#fff; font-size:1rem; font-weight:900; }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > div button { transition:transform .2s,background-color .2s; }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > div button:hover:not(:disabled) { transform:scale(1.1); }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > div button[data-state="+"] { background:var(--brand); color:var(--ink); }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > div button[data-state="-"] { background:rgb(255 255 255 / .15); color:#fff; }
+.shh-single :is(.addToCartBtns,.addPackToCartBtn) > div button[data-state="-"]:hover { background:#ef4444; }
+
+/* قیمت و علاقه‌مندی */
+.shh-single .mainPrice { color:var(--brand); font-weight:900; display:inline-block; }
+.shh-single .shh-pop { animation:shh-pop .45s ease; }
+.shh-single .favorite-btn { background:var(--sand); border-color:transparent; }
+.shh-single .favorite-btn:hover { color:#dc2626; transform:scale(1.1); }
+.shh-single .shh-bar { box-shadow:0 -10px 26px rgb(10 18 32 / .12); }
+
+/* ظاهر شدن هنگام اسکرول (فقط وقتی JavaScript فعال است) */
+.shh-single .shh-wait { opacity:0; translate:0 22px; }
+.shh-single .shh-reveal { transition:opacity .7s,translate .7s,transform .3s,box-shadow .3s,border-color .3s; }
+
+@keyframes shh-rise { from { opacity:0; transform:translateY(18px); } }
+@keyframes shh-pop { 40% { transform:scale(1.25); } }
+@keyframes shh-open { from { clip-path:inset(0 45% round 99px); opacity:0; } to { clip-path:inset(0 0 round 99px); } }
+@media (prefers-reduced-motion:reduce) { .shh-single *, .shh-single *::after { animation:none !important; transition:none !important; } }
