@@ -1,0 +1,24 @@
+[09-Oct-2026 14:55:39 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Ajax\AbstractAjaxService" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesExtraPlugins.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesExtraPlugins.php on line 13
+[09-Oct-2026 14:55:40 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Ajax\AbstractAjaxService" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesEducation.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesEducation.php on line 21
+[03-Nov-2026 00:39:33 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Ajax\AbstractAjaxService" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesExtraPlugins.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesExtraPlugins.php on line 13
+[03-Nov-2026 00:39:34 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Ajax\AbstractAjaxService" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesEducation.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesEducation.php on line 21
+[04-Dec-2026 00:00:17 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Ajax\AbstractAjaxService" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesEducation.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesEducation.php on line 21
+[04-Dec-2026 00:00:17 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Ajax\AbstractAjaxService" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesExtraPlugins.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/src/Ajax/ServicesExtraPlugins.php on line 13

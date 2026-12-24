@@ -1,0 +1,16 @@
+[05-Dec-2026 13:56:13 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer\PHPMailer\PHPMailer" not found in /home/shahreheadlighta/public_html/wp-includes/class-wp-phpmailer.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-includes/class-wp-phpmailer.php on line 16
+[05-Dec-2026 13:56:19 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Dependencies" not found in /home/shahreheadlighta/public_html/wp-includes/class-wp-scripts.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-includes/class-wp-scripts.php on line 18
+[05-Dec-2026 13:56:22 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Dependencies" not found in /home/shahreheadlighta/public_html/wp-includes/class-wp-styles.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-includes/class-wp-styles.php on line 18
+[05-Dec-2026 13:57:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_the_block_template_html() in /home/shahreheadlighta/public_html/wp-includes/template-canvas.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-includes/template-canvas.php on line 12

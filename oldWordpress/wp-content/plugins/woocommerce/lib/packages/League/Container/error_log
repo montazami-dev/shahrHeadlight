@@ -1,0 +1,15 @@
+[09-Oct-2026 14:54:38 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Vendor\League\Container\Argument\ArgumentResolverTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/ReflectionContainer.php on line 13
+[09-Oct-2026 14:54:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Automattic\WooCommerce\Vendor\Psr\Container\ContainerInterface" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/Container.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/Container.php on line 15
+[03-Nov-2026 00:32:28 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Vendor\League\Container\Argument\ArgumentResolverTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/ReflectionContainer.php on line 13
+[03-Nov-2026 00:32:29 UTC] PHP Fatal error:  Uncaught Error: Interface "Automattic\WooCommerce\Vendor\Psr\Container\ContainerInterface" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/Container.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/Container.php on line 15
+[04-Dec-2026 00:08:56 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Vendor\League\Container\Argument\ArgumentResolverTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/ReflectionContainer.php on line 13
+[04-Dec-2026 00:08:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Automattic\WooCommerce\Vendor\Psr\Container\ContainerInterface" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/Container.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/lib/packages/League/Container/Container.php on line 15

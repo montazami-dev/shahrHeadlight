@@ -1,0 +1,36 @@
+[09-Oct-2026 14:51:10 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\ServiceProvider\AbstractServiceProvider" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/AbstractServiceProvider.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/AbstractServiceProvider.php on line 25
+[09-Oct-2026 14:51:11 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\Definition\Definition" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/Definition.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/Definition.php on line 13
+[09-Oct-2026 14:51:11 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\Container" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/ExtendedContainer.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/ExtendedContainer.php on line 21
+[03-Nov-2026 00:31:38 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\Container" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/ExtendedContainer.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/ExtendedContainer.php on line 21
+[03-Nov-2026 00:31:38 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\ServiceProvider\AbstractServiceProvider" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/AbstractServiceProvider.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/AbstractServiceProvider.php on line 25
+[03-Nov-2026 00:31:38 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\Definition\Definition" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/Definition.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/Definition.php on line 13
+[04-Dec-2026 00:04:40 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\Container" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/ExtendedContainer.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/ExtendedContainer.php on line 21
+[04-Dec-2026 00:04:41 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\ServiceProvider\AbstractServiceProvider" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/AbstractServiceProvider.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/AbstractServiceProvider.php on line 25
+[04-Dec-2026 00:04:41 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Vendor\League\Container\Definition\Definition" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/Definition.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/DependencyManagement/Definition.php on line 13

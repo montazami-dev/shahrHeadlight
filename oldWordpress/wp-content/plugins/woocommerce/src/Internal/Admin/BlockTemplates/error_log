@@ -1,0 +1,33 @@
+[09-Oct-2026 14:51:31 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockFormattedTemplateTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/AbstractBlock.php on line 12
+[09-Oct-2026 14:51:31 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/Block.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/Block.php on line 12
+[09-Oct-2026 14:51:31 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlockTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockTemplate.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockTemplate.php on line 12
+[09-Oct-2026 14:51:31 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockContainerTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/AbstractBlockTemplate.php on line 11
+[09-Oct-2026 14:51:32 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockFormattedTemplateTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockContainerTrait.php on line 11
+[03-Nov-2026 00:31:33 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockContainerTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/AbstractBlockTemplate.php on line 11
+[03-Nov-2026 00:31:34 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockFormattedTemplateTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/AbstractBlock.php on line 12
+[03-Nov-2026 00:31:34 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/Block.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/Block.php on line 12
+[03-Nov-2026 00:31:34 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlockTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockTemplate.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockTemplate.php on line 12
+[03-Nov-2026 00:31:35 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockFormattedTemplateTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockContainerTrait.php on line 11
+[04-Dec-2026 00:05:17 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockContainerTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/AbstractBlockTemplate.php on line 11
+[04-Dec-2026 00:05:17 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockFormattedTemplateTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockContainerTrait.php on line 11
+[04-Dec-2026 00:05:18 UTC] PHP Fatal error:  Trait "Automattic\WooCommerce\Internal\Admin\BlockTemplates\BlockFormattedTemplateTrait" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/AbstractBlock.php on line 12
+[04-Dec-2026 00:05:18 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/Block.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/Block.php on line 12
+[04-Dec-2026 00:05:19 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlockTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockTemplate.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Admin/BlockTemplates/BlockTemplate.php on line 12

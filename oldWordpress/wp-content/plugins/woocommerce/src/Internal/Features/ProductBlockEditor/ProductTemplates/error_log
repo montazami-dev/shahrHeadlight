@@ -1,0 +1,84 @@
+[09-Oct-2026 14:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlockTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/AbstractProductFormTemplate.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/AbstractProductFormTemplate.php on line 15
+[09-Oct-2026 14:51:26 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Section.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Section.php on line 16
+[09-Oct-2026 14:51:26 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Group.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Group.php on line 17
+[09-Oct-2026 14:51:26 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\AbstractProductFormTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/SimpleProductTemplate.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/SimpleProductTemplate.php on line 18
+[09-Oct-2026 14:51:26 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductBlock.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductBlock.php on line 16
+[09-Oct-2026 14:51:27 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Subsection.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Subsection.php on line 15
+[09-Oct-2026 14:51:27 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\AbstractProductFormTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductVariationTemplate.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductVariationTemplate.php on line 15
+[03-Nov-2026 00:31:51 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Subsection.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Subsection.php on line 15
+[03-Nov-2026 00:31:51 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\AbstractProductFormTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/SimpleProductTemplate.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/SimpleProductTemplate.php on line 18
+[03-Nov-2026 00:31:52 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\AbstractProductFormTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductVariationTemplate.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductVariationTemplate.php on line 15
+[03-Nov-2026 00:31:52 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductBlock.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductBlock.php on line 16
+[03-Nov-2026 00:31:52 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlockTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/AbstractProductFormTemplate.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/AbstractProductFormTemplate.php on line 15
+[03-Nov-2026 00:31:53 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Section.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Section.php on line 16
+[03-Nov-2026 00:31:53 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Group.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Group.php on line 17
+[04-Dec-2026 00:05:22 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductBlock.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductBlock.php on line 16
+[04-Dec-2026 00:05:22 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Section.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Section.php on line 16
+[04-Dec-2026 00:05:22 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\AbstractProductFormTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/SimpleProductTemplate.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/SimpleProductTemplate.php on line 18
+[04-Dec-2026 00:05:23 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Admin\BlockTemplates\AbstractBlockTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/AbstractProductFormTemplate.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/AbstractProductFormTemplate.php on line 15
+[04-Dec-2026 00:05:23 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Subsection.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Subsection.php on line 15
+[04-Dec-2026 00:05:24 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\AbstractProductFormTemplate" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductVariationTemplate.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/ProductVariationTemplate.php on line 15
+[04-Dec-2026 00:05:24 UTC] PHP Fatal error:  Uncaught Error: Class "Automattic\WooCommerce\Internal\Features\ProductBlockEditor\ProductTemplates\ProductBlock" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Group.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/src/Internal/Features/ProductBlockEditor/ProductTemplates/Group.php on line 17

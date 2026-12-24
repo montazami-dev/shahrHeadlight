@@ -1,0 +1,12 @@
+[09-Oct-2026 14:56:48 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Laravel\SerializableClosure\Contracts\Signer" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/laravel/serializable-closure/src/Signers/Hmac.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/laravel/serializable-closure/src/Signers/Hmac.php on line 6
+[03-Nov-2026 00:36:45 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Laravel\SerializableClosure\Contracts\Signer" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/laravel/serializable-closure/src/Signers/Hmac.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/laravel/serializable-closure/src/Signers/Hmac.php on line 6
+[04-Dec-2026 00:00:41 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Laravel\SerializableClosure\Contracts\Signer" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/laravel/serializable-closure/src/Signers/Hmac.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/laravel/serializable-closure/src/Signers/Hmac.php on line 6

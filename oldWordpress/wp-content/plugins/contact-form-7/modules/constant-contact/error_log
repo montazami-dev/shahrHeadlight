@@ -1,0 +1,24 @@
+[09-Oct-2026 14:58:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/doi.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/doi.php on line 9
+[09-Oct-2026 14:58:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/contact-form-properties.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/contact-form-properties.php on line 3
+[03-Nov-2026 00:39:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/doi.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/doi.php on line 9
+[03-Nov-2026 00:39:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/contact-form-properties.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/contact-form-properties.php on line 3
+[04-Dec-2026 00:12:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/doi.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/doi.php on line 9
+[04-Dec-2026 00:12:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/contact-form-properties.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/contact-form-7/modules/constant-contact/contact-form-properties.php on line 3

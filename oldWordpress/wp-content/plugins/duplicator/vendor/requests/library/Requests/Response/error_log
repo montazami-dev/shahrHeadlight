@@ -1,0 +1,12 @@
+[09-Oct-2026 14:55:35 UTC] PHP Fatal error:  Uncaught Error: Class "Requests_Utility_CaseInsensitiveDictionary" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Response/Headers.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Response/Headers.php on line 13
+[03-Nov-2026 00:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Requests_Utility_CaseInsensitiveDictionary" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Response/Headers.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Response/Headers.php on line 13
+[03-Dec-2026 23:59:19 UTC] PHP Fatal error:  Uncaught Error: Class "Requests_Utility_CaseInsensitiveDictionary" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Response/Headers.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Response/Headers.php on line 13

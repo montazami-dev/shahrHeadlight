@@ -1,0 +1,24 @@
+[09-Oct-2026 14:59:01 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/Product.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/Product.php on line 0
+[09-Oct-2026 14:59:01 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/License.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/License.php on line 0
+[03-Nov-2026 00:35:53 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/Product.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/Product.php on line 0
+[03-Nov-2026 00:35:53 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/License.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/License.php on line 0
+[04-Dec-2026 00:11:32 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/Product.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/Product.php on line 0
+[04-Dec-2026 00:11:33 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/License.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/License/License.php on line 0

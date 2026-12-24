@@ -1,0 +1,60 @@
+[09-Oct-2026 14:56:41 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/ResolverChain.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/ResolverChain.php on line 12
+[09-Oct-2026 14:56:41 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php on line 11
+[09-Oct-2026 14:56:41 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php on line 15
+[09-Oct-2026 14:56:41 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/TypeHintResolver.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/TypeHintResolver.php on line 13
+[09-Oct-2026 14:56:42 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php on line 17
+[03-Nov-2026 00:37:01 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php on line 17
+[03-Nov-2026 00:37:02 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/TypeHintResolver.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/TypeHintResolver.php on line 13
+[03-Nov-2026 00:37:02 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php on line 15
+[03-Nov-2026 00:37:02 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/ResolverChain.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/ResolverChain.php on line 12
+[03-Nov-2026 00:37:03 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php on line 11
+[04-Dec-2026 00:01:05 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/DefaultValueResolver.php on line 11
+[04-Dec-2026 00:01:05 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/NumericArrayResolver.php on line 17
+[04-Dec-2026 00:01:05 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/AssociativeArrayResolver.php on line 15
+[04-Dec-2026 00:01:06 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/ResolverChain.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/ResolverChain.php on line 12
+[04-Dec-2026 00:01:06 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/TypeHintResolver.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/invoker/src/ParameterResolver/TypeHintResolver.php on line 13

@@ -1,0 +1,12 @@
+[09-Oct-2026 14:55:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Requests_Hooker" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Hooks.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Hooks.php on line 15
+[03-Nov-2026 00:38:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Requests_Hooker" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Hooks.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Hooks.php on line 15
+[03-Dec-2026 23:58:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Requests_Hooker" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Hooks.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/vendor/requests/library/Requests/Hooks.php on line 15

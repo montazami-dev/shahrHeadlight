@@ -1,0 +1,15 @@
+[09-Oct-2026 14:58:31 UTC] PHP Warning:  main(defuse-crypto.phar): Failed to open stream: No such file or directory in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php on line 0
+[09-Oct-2026 14:58:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'defuse-crypto.phar' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php on line 0
+[03-Nov-2026 00:35:29 UTC] PHP Warning:  main(defuse-crypto.phar): Failed to open stream: No such file or directory in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php on line 0
+[03-Nov-2026 00:35:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'defuse-crypto.phar' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php on line 0
+[04-Dec-2026 00:11:08 UTC] PHP Warning:  main(defuse-crypto.phar): Failed to open stream: No such file or directory in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php on line 0
+[04-Dec-2026 00:11:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'defuse-crypto.phar' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/vendor/defuse/php-encryption/dist/phar-testing-autoload.php on line 0

@@ -1,0 +1,18 @@
+[09-Oct-2026 14:55:10 UTC] PHP Warning:  Undefined variable $tplData in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 13
+[09-Oct-2026 14:55:10 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 13
+[09-Oct-2026 14:55:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function esc_url() in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 16
+[03-Nov-2026 00:39:16 UTC] PHP Warning:  Undefined variable $tplData in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 13
+[03-Nov-2026 00:39:16 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 13
+[03-Nov-2026 00:39:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function esc_url() in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 16
+[03-Dec-2026 23:59:39 UTC] PHP Warning:  Undefined variable $tplData in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 13
+[03-Dec-2026 23:59:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 13
+[03-Dec-2026 23:59:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function esc_url() in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/parts/cross_promotion/item.php on line 16
