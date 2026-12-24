@@ -1,0 +1,24 @@
+[09-Oct-2026 14:56:39 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\DI\Factory\RequestedEntry" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/RequestedEntryHolder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/RequestedEntryHolder.php on line 10
+[09-Oct-2026 14:56:39 UTC] PHP Fatal error:  Uncaught Error: Using $this when not in object context in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/Template.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/Template.php on line 4
+[03-Nov-2026 00:36:57 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\DI\Factory\RequestedEntry" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/RequestedEntryHolder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/RequestedEntryHolder.php on line 10
+[03-Nov-2026 00:36:58 UTC] PHP Fatal error:  Uncaught Error: Using $this when not in object context in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/Template.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/Template.php on line 4
+[04-Dec-2026 00:00:56 UTC] PHP Fatal error:  Uncaught Error: Using $this when not in object context in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/Template.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/Template.php on line 4
+[04-Dec-2026 00:00:56 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\DI\Factory\RequestedEntry" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/RequestedEntryHolder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Compiler/RequestedEntryHolder.php on line 10

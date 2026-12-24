@@ -1,0 +1,150 @@
+[09-Oct-2026 14:59:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function __() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/dashboard.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/dashboard.php on line 0
+[09-Oct-2026 14:59:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/emptyPage.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/emptyPage.php on line 0
+[09-Oct-2026 14:59:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/localProducts.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/localProducts.php on line 0
+[09-Oct-2026 14:59:08 UTC] PHP Warning:  Undefined variable $notification in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[09-Oct-2026 14:59:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[09-Oct-2026 14:59:08 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Utility\Date" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[09-Oct-2026 14:59:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/plugins.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/plugins.php on line 0
+[09-Oct-2026 14:59:09 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Helpers\Helper" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/showcase.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/showcase.php on line 0
+[09-Oct-2026 14:59:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/backup.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/backup.php on line 0
+[09-Oct-2026 14:59:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/themes.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/themes.php on line 0
+[09-Oct-2026 14:59:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/settings.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/settings.php on line 0
+[09-Oct-2026 14:59:10 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Helpers\Helper" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/help.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/help.php on line 0
+[09-Oct-2026 14:59:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/notification.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/notification.php on line 0
+[09-Oct-2026 14:59:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/licenseManagement.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/licenseManagement.php on line 0
+[03-Nov-2026 00:36:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function __() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/dashboard.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/dashboard.php on line 0
+[03-Nov-2026 00:36:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/settings.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/settings.php on line 0
+[03-Nov-2026 00:36:04 UTC] PHP Warning:  Undefined variable $notification in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[03-Nov-2026 00:36:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[03-Nov-2026 00:36:04 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Utility\Date" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[03-Nov-2026 00:36:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/localProducts.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/localProducts.php on line 0
+[03-Nov-2026 00:36:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/plugins.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/plugins.php on line 0
+[03-Nov-2026 00:36:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/emptyPage.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/emptyPage.php on line 0
+[03-Nov-2026 00:36:05 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Helpers\Helper" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/help.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/help.php on line 0
+[03-Nov-2026 00:36:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/licenseManagement.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/licenseManagement.php on line 0
+[03-Nov-2026 00:36:06 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Helpers\Helper" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/showcase.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/showcase.php on line 0
+[03-Nov-2026 00:36:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/notification.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/notification.php on line 0
+[03-Nov-2026 00:36:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/themes.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/themes.php on line 0
+[03-Nov-2026 00:36:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/backup.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/backup.php on line 0
+[04-Dec-2026 00:11:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/plugins.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/plugins.php on line 0
+[04-Dec-2026 00:11:44 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Helpers\Helper" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/help.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/help.php on line 0
+[04-Dec-2026 00:11:45 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Helpers\Helper" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/showcase.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/showcase.php on line 0
+[04-Dec-2026 00:11:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/themes.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/themes.php on line 0
+[04-Dec-2026 00:11:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/licenseManagement.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/licenseManagement.php on line 0
+[04-Dec-2026 00:11:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/settings.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/settings.php on line 0
+[04-Dec-2026 00:11:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/localProducts.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/localProducts.php on line 0
+[04-Dec-2026 00:11:46 UTC] PHP Warning:  Undefined variable $notification in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[04-Dec-2026 00:11:46 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[04-Dec-2026 00:11:46 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\Core\Utility\Date" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/singleNotification.php on line 0
+[04-Dec-2026 00:11:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function __() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/dashboard.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/dashboard.php on line 0
+[04-Dec-2026 00:11:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/notification.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/notification.php on line 0
+[04-Dec-2026 00:11:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/backup.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/backup.php on line 0
+[04-Dec-2026 00:11:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/emptyPage.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/pages/emptyPage.php on line 0

@@ -1,0 +1,12 @@
+[09-Oct-2026 14:59:03 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Update/Update.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Update/Update.php on line 0
+[03-Nov-2026 00:36:09 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Update/Update.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Update/Update.php on line 0
+[04-Dec-2026 00:11:25 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Update/Update.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Update/Update.php on line 0

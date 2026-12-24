@@ -1,0 +1,36 @@
+[09-Oct-2026 14:58:58 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Themes.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Themes.php on line 0
+[09-Oct-2026 14:58:58 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Plugins.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Plugins.php on line 0
+[09-Oct-2026 14:58:59 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/ProductsHooks.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/ProductsHooks.php on line 0
+[03-Nov-2026 00:36:08 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Plugins.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Plugins.php on line 0
+[03-Nov-2026 00:36:08 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Themes.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Themes.php on line 0
+[03-Nov-2026 00:36:08 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/ProductsHooks.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/ProductsHooks.php on line 0
+[04-Dec-2026 00:11:23 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Themes.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Themes.php on line 0
+[04-Dec-2026 00:11:24 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/ProductsHooks.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/ProductsHooks.php on line 0
+[04-Dec-2026 00:11:24 UTC] PHP Fatal error:  Uncaught Error: Interface "RTL\RSM\Core\RtlInterface\Singleton" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Plugins.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Products/Plugins.php on line 0

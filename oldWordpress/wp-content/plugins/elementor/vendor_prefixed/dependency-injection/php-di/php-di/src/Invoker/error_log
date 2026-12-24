@@ -1,0 +1,24 @@
+[09-Oct-2026 14:56:38 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/DefinitionParameterResolver.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/DefinitionParameterResolver.php on line 17
+[09-Oct-2026 14:56:38 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/FactoryParameterResolver.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/FactoryParameterResolver.php on line 19
+[03-Nov-2026 00:36:52 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/DefinitionParameterResolver.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/DefinitionParameterResolver.php on line 17
+[03-Nov-2026 00:36:53 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/FactoryParameterResolver.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/FactoryParameterResolver.php on line 19
+[04-Dec-2026 00:00:53 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/FactoryParameterResolver.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/FactoryParameterResolver.php on line 19
+[04-Dec-2026 00:00:53 UTC] PHP Fatal error:  Uncaught Error: Interface "ElementorDeps\Invoker\ParameterResolver\ParameterResolver" not found in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/DefinitionParameterResolver.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/elementor/vendor_prefixed/dependency-injection/php-di/php-di/src/Invoker/DefinitionParameterResolver.php on line 17

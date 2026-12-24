@@ -1,0 +1,12 @@
+[09-Oct-2026 14:54:57 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Core\Controllers\ControllersManager" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/admin_pages/about_us/tabs.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/admin_pages/about_us/tabs.php on line 15
+[03-Nov-2026 00:39:06 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Core\Controllers\ControllersManager" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/admin_pages/about_us/tabs.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/admin_pages/about_us/tabs.php on line 15
+[03-Dec-2026 23:59:43 UTC] PHP Fatal error:  Uncaught Error: Class "Duplicator\Core\Controllers\ControllersManager" not found in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/admin_pages/about_us/tabs.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/duplicator/template/admin_pages/about_us/tabs.php on line 15

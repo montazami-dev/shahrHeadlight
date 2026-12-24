@@ -1,0 +1,60 @@
+[09-Oct-2026 14:54:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/CSSNamespace.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/CSSNamespace.php on line 11
+[09-Oct-2026 14:54:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Charset.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Charset.php on line 17
+[09-Oct-2026 14:54:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Renderable" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/AtRule.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/AtRule.php on line 8
+[09-Oct-2026 14:54:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Import.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Import.php on line 12
+[09-Oct-2026 14:54:12 UTC] PHP Fatal error:  Uncaught Error: Class "Sabberworm\CSS\Property\Selector" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/KeyframeSelector.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/KeyframeSelector.php on line 5
+[03-Nov-2026 00:35:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Renderable" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/AtRule.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/AtRule.php on line 8
+[03-Nov-2026 00:35:01 UTC] PHP Fatal error:  Uncaught Error: Class "Sabberworm\CSS\Property\Selector" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/KeyframeSelector.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/KeyframeSelector.php on line 5
+[03-Nov-2026 00:35:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/CSSNamespace.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/CSSNamespace.php on line 11
+[03-Nov-2026 00:35:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Import.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Import.php on line 12
+[03-Nov-2026 00:35:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Charset.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Charset.php on line 17
+[04-Dec-2026 00:09:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/CSSNamespace.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/CSSNamespace.php on line 11
+[04-Dec-2026 00:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Charset.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Charset.php on line 17
+[04-Dec-2026 00:09:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Renderable" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/AtRule.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/AtRule.php on line 8
+[04-Dec-2026 00:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Sabberworm\CSS\Property\AtRule" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Import.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/Import.php on line 12
+[04-Dec-2026 00:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Sabberworm\CSS\Property\Selector" not found in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/KeyframeSelector.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/woocommerce/vendor/sabberworm/php-css-parser/src/Property/KeyframeSelector.php on line 5

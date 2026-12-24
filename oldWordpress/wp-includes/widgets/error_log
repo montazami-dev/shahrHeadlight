@@ -1,0 +1,4 @@
+[05-Dec-2026 13:58:35 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/shahreheadlighta/public_html/wp-includes/widgets/class-wp-widget-block.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-includes/widgets/class-wp-widget-block.php on line 17

@@ -1,0 +1,18 @@
+[09-Oct-2026 14:59:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/404.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/404.php on line 0
+[09-Oct-2026 14:59:18 UTC] PHP Warning:  Undefined variable $massege in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/error.php on line 0
+[09-Oct-2026 14:59:18 UTC] PHP Warning:  Undefined variable $value in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/error.php on line 0
+[03-Nov-2026 00:36:07 UTC] PHP Warning:  Undefined variable $massege in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/error.php on line 0
+[03-Nov-2026 00:36:07 UTC] PHP Warning:  Undefined variable $value in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/error.php on line 0
+[03-Nov-2026 00:36:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/404.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/404.php on line 0
+[04-Dec-2026 00:11:43 UTC] PHP Warning:  Undefined variable $massege in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/error.php on line 0
+[04-Dec-2026 00:11:43 UTC] PHP Warning:  Undefined variable $value in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/error.php on line 0
+[04-Dec-2026 00:11:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function rtlAssets() in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/404.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/Front/Views/errors/404.php on line 0

@@ -1,0 +1,72 @@
+[09-Oct-2026 14:58:54 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/DashboardController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/DashboardController.php on line 0
+[09-Oct-2026 14:58:55 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/LicenseController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/LicenseController.php on line 0
+[09-Oct-2026 14:58:55 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/NotificationController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/NotificationController.php on line 0
+[09-Oct-2026 14:58:55 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/SettingsController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/SettingsController.php on line 0
+[09-Oct-2026 14:58:56 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/BackupController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/BackupController.php on line 0
+[09-Oct-2026 14:58:56 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/ShowcaseController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/ShowcaseController.php on line 0
+[03-Nov-2026 00:35:40 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/ShowcaseController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/ShowcaseController.php on line 0
+[03-Nov-2026 00:35:40 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/LicenseController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/LicenseController.php on line 0
+[03-Nov-2026 00:35:41 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/DashboardController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/DashboardController.php on line 0
+[03-Nov-2026 00:35:41 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/SettingsController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/SettingsController.php on line 0
+[03-Nov-2026 00:35:41 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/BackupController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/BackupController.php on line 0
+[03-Nov-2026 00:35:42 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/NotificationController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/NotificationController.php on line 0
+[04-Dec-2026 00:11:53 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/DashboardController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/DashboardController.php on line 0
+[04-Dec-2026 00:11:54 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/LicenseController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/LicenseController.php on line 0
+[04-Dec-2026 00:11:54 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/ShowcaseController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/ShowcaseController.php on line 0
+[04-Dec-2026 00:11:55 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/SettingsController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/SettingsController.php on line 0
+[04-Dec-2026 00:11:56 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/BackupController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/BackupController.php on line 0
+[04-Dec-2026 00:11:56 UTC] PHP Fatal error:  Uncaught Error: Class "RTL\RSM\App\Controller" not found in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/NotificationController.php:0
+Stack trace:
+#0 {main}
+  thrown in /home/shahreheadlighta/public_html/wp-content/plugins/RTL-CareUnit/RTL/App/Controllers/NotificationController.php on line 0
